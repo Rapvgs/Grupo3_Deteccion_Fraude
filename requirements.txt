@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+imbalanced-learn
+fastapi
+uvicorn
+streamlit
+requests
+joblib
+openpyxl
