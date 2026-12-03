@@ -1,0 +1,7 @@
+Modelo;Tratamiento;Accuracy;Precision;Recall;F1-Score;ROC-AUC;PR-AUC
+Logistic Regression;Baseline;0.90;0.74;0.27;0.40;0.84;0.53
+Logistic Regression;SMOTENC;0.76;0.29;0.72;0.42;0.82;0.47
+Random Forest;Baseline;0.90;0.70;0.23;0.35;0.82;0.46
+Random Forest;SMOTENC;0.84;0.35;0.37;0.36;0.79;0.35
+SVM;Baseline;0.90;0.83;0.17;0.28;0.72;0.44
+SVM;SMOTENC;0.77;0.29;0.61;0.39;0.78;0.32
